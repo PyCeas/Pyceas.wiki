@@ -25,5 +25,6 @@ Use the label:
 - Please ensure the description of your issue or PR is clear and detailed.
 - If applicable, include screenshots, logs, or code snippets to help reviewers understand the context.
 - Follow the project's contribution guidelines for creating and managing issues.
+- You can see here our [labels](https://github.com/PyCeas/Pyceas/labels).
 
 Feel free to reach out to the maintainers if you have any questions about using these labels!
