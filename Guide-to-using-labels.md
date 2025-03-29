@@ -1,4 +1,4 @@
-# What type of action would I like to do on the project?
+# A. What type of action would I like to do on the project?
 
 ### 1. Reporting a Bug
 Use the label:
@@ -11,6 +11,15 @@ Use the label:
 ### 3. Requesting a New Feature
 Use the label:
 - `type:feature request`
+
+# B. Which area of the project is affected?
+
+### 1. It affects a specific part of the project that does is not visible during gameplay.
+Use the label:
+* `area: ...`
+### 2. It affects something that is noticeable during gameplay.
+Use the label:
+* `game: ...`
 
 ## Additional Notes
 - Please ensure the description of your issue or PR is clear and detailed.
