@@ -10,7 +10,7 @@ Use the label:
 
 ### 3. Requesting a New Feature
 Use the label:
-- `type:feature request`
+- `type:feature`
 
 # B. Which area of the project is affected?
 
